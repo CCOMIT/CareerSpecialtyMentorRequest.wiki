@@ -34,6 +34,9 @@
   - Do we need a weighted matching system?  (100% = exact match, 90% = close match, etc)
 - Send emails and show feedback page after submitting
 
+## Survey page
+- Allows student to confirm Yes/No response to whether they have been contacted
+
 ## Email notifications
 - When student submits request, POCs for the department/specialty are notified
 - Presumably, mentor and/or student are notified when mentor is assigned by POC
@@ -63,4 +66,6 @@
     - Who can create admins?
   - Developer
 
+## Other
+- It was discussed that there is a Career Counseling Drupal site that should link to our app
   
