@@ -11,6 +11,7 @@
 - When mentor is assigned by POC, is mentor notified automatically?
 - What does this mean (to us)? 
   > Consult the Office of Diversity and Inclusion to provide a list of mentors willing to help the URM students navigate medical training at Iowa.  This would be a part of the web based request system where a URM student can request a mentor of similar ethnicity.
+- We discussed that some fields (gender? ethnicity?) can be requested but should be ignored when filtering the mentor list.  What are those fields?
 
 ## Workflow
 1. Student submits match criteria or specific mentor request
