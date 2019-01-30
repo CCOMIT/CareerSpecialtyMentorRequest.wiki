@@ -9,14 +9,14 @@
   * Use scoring system, and show score in suggested match list
   * Show current matches and allow user to deselect students no longer being mentored
   * Show the number of slots remaining
-* Come up with plan for 
 
 ### Mentors
 * Need to allow for multiple training locations
 * Provide threshold input defaulted to 5.  Replace the *currently accepting* checkbox?
 * Show students currently assigned in table and modal.  Allow termination in modal.
 * APR:
-  * Pull in all 
+  * Pull in all training locations except "internship".  Also store "major"?
+  * Pull in preferred names
 
 ### Users
 * Need to flesh out how user roles should work.  
