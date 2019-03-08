@@ -15,5 +15,6 @@
 * It was decided the surveys will have more options than just yes/no.  Dr Choi will come up with the options and associated text.
 
 ### Version 2
+* Allow student to select multiple specialties when making request
 * Mentor and student should be surveyed periodically to confirm mentorship is still active
 * Some sort of check to determine if student has graduated, and then...???
