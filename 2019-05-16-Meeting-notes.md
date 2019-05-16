@@ -1,0 +1,6 @@
+* Dr Choi had a concern when cleaning up duplicate locations: when he changes a location for someone, does the LocationRole carry over to the new location?  I told him “yes”, but the more I thought about it, that's not true.  This needs to be looked at.
+* A "campus" designation needs to be added for mentors and students, with Iowa City and Des Moines as the current options.  
+  * The student should also have an "Any Campus" option.
+  * Duane identified Colin Cramer (sp?) as someone who has been on both campuses.  We can look at his info in SID and see if there's a way of determining the current campus.  But...do we need to?  Maybe we should just default to "Any Campus"?
+* We discussed the restriction of not allowing the student to request a specialty if they're already assigned to a mentor with that specialty.  It was decided this restriction should not be implemented.
+* [v2] Show a flag image in the Requests table if a request has been made by someone who is already assigned to a mentor.  Could maybe use a different image if they are already assigned to a mentor with the same specialty vs a different one.
