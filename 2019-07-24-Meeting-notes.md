@@ -1,0 +1,2 @@
+* We discussed whether it would be a good idea to filter the student view matches so that only exact matches are shown.  Dr Choi wants to try it out on Test before making a decision.
+* Next time we meet he wants to compare our v2 lists
