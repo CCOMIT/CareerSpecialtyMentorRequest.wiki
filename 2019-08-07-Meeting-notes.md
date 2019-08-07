@@ -1,0 +1,6 @@
+* Dr Choi would like the ability to assign a student to a mentor of any specialty, not just the specialty requested by the student.  He considers this a priority and I said I should be able to get this changed by EOW.
+* Dr Choi identified a problem where he was unable to correct a HawkID that had a tab at the beginning.  (App would respond that the HawkID already exists).  We'll want to account for this in code.
+* Dr Choi would like to have mentor comments displayed on the mentor list.  We discussed this in the context of the Student page, but I think we would also like this from the Requests page and/or modal.
+* Dr Choi would like the email address of the counterparts included in Dispatch emails.
+* Dr Choi would like a limit applied to the number of active mentorships a student is engaged in.  This warrants further discussion b/c they could fire off 20 requests before they are assigned to anyone, and I think that is part of what he wants to avoid.  The other part is that he wants to prevent himself from assigning a student to more than n mentors.
+* It was decided that the student email will have bold type added as shown here: **Please contact your assigned mentor as soon as possible** to plan for future encounters at mutually convenient times.
