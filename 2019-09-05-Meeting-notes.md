@@ -4,7 +4,7 @@ Similarly, a student should be restricted to one mentor per specialty, BUT Dr Ch
 
 We also discussed the situation where a mentor has a collective limit of, say, two for CSM and SSFA.  If both a CSM and a SSFA are assigned to the mentor, the app will only know about the CSM since we don't currently track SSFA assignments.  So, the app won't know the limit has been reached.  It was decided that Dr Choi will manually decrement the mentor limit when this situation arises.
 
-UPDATE: Dr Choi just emailed to confirm the above limits of three and one, respectively.
+**UPDATE: Dr Choi just emailed to confirm the above limits of three and one, respectively.**
 
 
 
